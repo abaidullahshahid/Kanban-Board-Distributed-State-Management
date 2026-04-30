@@ -1,0 +1,5 @@
+kanban-backend.zip
+*.mp4
+*.docx
+node_modules/
+.env
